@@ -137,7 +137,7 @@ jobs:
 
       # Keep PNPM_VERSION equal to the pnpm that wrote ui/pnpm-lock.yaml. If ui/package.json
       # gains a "packageManager" field, it must name the same version (or drop `version:`).
-      - uses: pnpm/action-setup@0977fd99725f1db4007ccb2928dbb4e90d06cc86 # v6.0.10
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
         with:
           version: ${{ env.PNPM_VERSION }}
           package_json_file: ui/package.json
@@ -215,7 +215,7 @@ jobs:
       # ---------------------------------------------------------------- build + upload
 
       - name: Build bundles
-        uses: tauri-apps/tauri-action@1deb371b0cd8bd54025b384f1cd735e725c4060f # v1.0.0
+        uses: tauri-apps/tauri-action@2bdb93444bec41549fade7826d20ae1631b599eb # v1.0.1
         env:
           OXBASE_UI_PREBUILT: "1"
           TAURI_APP_PATH: ${{ github.workspace }}/crates/app-tauri
